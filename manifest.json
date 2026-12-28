@@ -1,312 +1,117 @@
 {
   "title": "أصولي | المقر الإداري",
-  "snapshot_date": "2026-12-28",
-  "timezone": "Asia/Amman",
   "pages": [
     {
       "title": "أصولي | المقر الإداري",
       "path": "README.md",
       "parent": null,
-      "source": "https://chatgpt.com/space/page_dfee2b42f8d481918c0cd2e1c521991c",
-      "version": 3,
-      "updated": "2026-12-28T06:14:11.431645Z",
-      "source_markdown_sha256": "1df9c8d413d0d2e6318230ed914beaadcf9aa838f61020a5b41efe53e37409dd",
-      "body_start_byte": 2404,
-      "body_bytes": 2210,
-      "links": {
-        "pages/website.md": "https://chatgpt.com/space/page_741900898bc08191a4b45944d1421f67",
-        "pages/strategy.md": "https://chatgpt.com/space/page_8ed8c0cb85a48191bf0c30cdc76c75e6",
-        "pages/marketing.md": "https://chatgpt.com/space/page_053b010afda08191941027e5c36e696a",
-        "pages/legal/README.md": "https://chatgpt.com/space/page_deafbaae27e0819187c2e2929e6d2372",
-        "pages/owner-intake.md": "https://chatgpt.com/space/page_e625e07704dc8191ba77bd2bcf61facf",
-        "pages/property-management.md": "https://chatgpt.com/space/page_926782562e348191a48554b9413ced3f",
-        "pages/finance.md": "https://chatgpt.com/space/page_aa6d5892f1308191a9bee7ec90470200",
-        "pages/collections.md": "https://chatgpt.com/space/page_77ce82a671d88191a038561549496e15",
-        "pages/insurance/README.md": "https://chatgpt.com/space/page_f8be6cfeee388191aeab907dda63ebdb",
-        "pages/tasks.md": "https://chatgpt.com/space/page_d50051e91a848191b7f80eac08f2a830",
-        "pages/market-study.md": "https://chatgpt.com/space/page_ffcd60368b6081918d79c8254e04fc15"
-      }
+      "bytes": 5331,
+      "sha256": "127a0c335a3302060910232ffde7056ea9876cc5514770cbcffc13e0322b7899"
     },
     {
       "title": "تطوير الموقع الإلكتروني",
       "path": "pages/website.md",
       "parent": "README.md",
-      "source": "https://chatgpt.com/space/page_741900898bc08191a4b45944d1421f67",
-      "version": 2,
-      "updated": "2026-12-28T06:19:48.461274Z",
-      "source_markdown_sha256": "c0dcb827a887abbe1e43b3f245943ea0852b4a87a9240d86def6efa79b93ac08",
-      "body_start_byte": 189,
-      "body_bytes": 3199,
-      "links": {
-        "../README.md": "https://chatgpt.com/space/page_dfee2b42f8d481918c0cd2e1c521991c",
-        "insurance/README.md": "https://chatgpt.com/space/page_f8be6cfeee388191aeab907dda63ebdb",
-        "insurance/website-draft.md": "https://chatgpt.com/space/page_8a32be2dafc48191a6f2654da392f953"
-      }
+      "bytes": 3118,
+      "sha256": "0acd7a1eaffe4cf1715e616e671fb08b16243db833ac65ba8ee1082b2f8fe925"
     },
     {
       "title": "الاستراتيجية ومؤشرات الأداء",
       "path": "pages/strategy.md",
       "parent": "README.md",
-      "source": "https://chatgpt.com/space/page_8ed8c0cb85a48191bf0c30cdc76c75e6",
-      "version": 2,
-      "updated": "2026-12-28T06:15:39.228274Z",
-      "source_markdown_sha256": "75e02719f3bb366d284a07ec11fb34fed847ca37032df080965ea21733a42c0c",
-      "body_start_byte": 197,
-      "body_bytes": 1640,
-      "links": {
-        "../README.md": "https://chatgpt.com/space/page_dfee2b42f8d481918c0cd2e1c521991c",
-        "insurance/README.md": "https://chatgpt.com/space/page_f8be6cfeee388191aeab907dda63ebdb",
-        "market-study.md": "https://chatgpt.com/space/page_ffcd60368b6081918d79c8254e04fc15"
-      }
+      "bytes": 1740,
+      "sha256": "70e52ad50cc8c6104bf92fb1cdb725fdf69a0f7b83133d9a4c1f2f98f9a56052"
     },
     {
       "title": "التسويق والمبيعات",
       "path": "pages/marketing.md",
       "parent": "README.md",
-      "source": "https://chatgpt.com/space/page_053b010afda08191941027e5c36e696a",
-      "version": 2,
-      "updated": "2026-12-28T06:15:14.052988Z",
-      "source_markdown_sha256": "5ecff142fa003485f24b58d8f62c4ad4b4d19156c797ccdc9dd4ae4c7dacf583",
-      "body_start_byte": 178,
-      "body_bytes": 2355,
-      "links": {
-        "../README.md": "https://chatgpt.com/space/page_dfee2b42f8d481918c0cd2e1c521991c",
-        "owner-intake.md": "https://chatgpt.com/space/page_e625e07704dc8191ba77bd2bcf61facf",
-        "insurance/README.md": "https://chatgpt.com/space/page_f8be6cfeee388191aeab907dda63ebdb",
-        "insurance/website-draft.md": "https://chatgpt.com/space/page_8a32be2dafc48191a6f2654da392f953"
-      }
+      "bytes": 2436,
+      "sha256": "d1a585b5a5b8a65ee71c2d705ac6536e6f080216271f7c3c8845f2066137709a"
     },
     {
       "title": "الشؤون القانونية والعقود",
       "path": "pages/legal/README.md",
       "parent": "README.md",
-      "source": "https://chatgpt.com/space/page_deafbaae27e0819187c2e2929e6d2372",
-      "version": 5,
-      "updated": "2026-12-28T06:15:06.717049Z",
-      "source_markdown_sha256": "c6bd70487789fc569829825737ea0b3b8501f7f7cf7fe5bb68b1cb080814320c",
-      "body_start_byte": 448,
-      "body_bytes": 5479,
-      "links": {
-        "../../README.md": "https://chatgpt.com/space/page_dfee2b42f8d481918c0cd2e1c521991c",
-        "../insurance/README.md": "https://chatgpt.com/space/page_f8be6cfeee388191aeab907dda63ebdb",
-        "review-0830.md": "https://chatgpt.com/space/page_4e3ea79c9c808191a68c67aecc38bc36",
-        "../../files/legal-review/Osoolli-Review.pdf": "library-file:fde1_bGliZmlsZV8xaU5uYjlIY2dvV3FWcHA2MEY0THVB_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/Osoolli-Word.zip": "library-file:fde1_bGliZmlsZV9CMGZpWWhacE5FQzRkZUNpX3U3QV93_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/00-Decision.docx": "library-file:fde1_bGliZmlsZV82emtMbGFaUGdLekVndmN4Z1NSUkVR_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/Index.docx": "library-file:fde1_bGliZmlsZV81bDRiMUFxTXdOamw2R1dYczJJNDhn_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/01-Formation.docx": "library-file:fde1_bGliZmlsZV94WjZYMHFwNk16R2NTeHY1eVd4Q01n_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/02-Management.docx": "library-file:fde1_bGliZmlsZV92c1gtU0oweGZxUDduUDhXWlBxcl9n_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/03-Costs.docx": "library-file:fde1_bGliZmlsZV9HRlRBcGJESUowOFNpekFCbGFraURR_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/04-Counsel.docx": "library-file:fde1_bGliZmlsZV9kX01kLWRiRGxYTmotN0Z3My0zYUFn_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/05-Residential.docx": "library-file:fde1_bGliZmlsZV9oRG92cGQ5VFU0dmxEYy1HM0piWndB_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/06-Commercial.docx": "library-file:fde1_bGliZmlsZV9hMVhvcnE2MDdrb0NnbmJ6c0ZQSHN3_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/07-Authority.docx": "library-file:fde1_bGliZmlsZV9rNmtkRkNycVF3X1c2dGZ5U3kzWVBR_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/08-Handover.docx": "library-file:fde1_bGliZmlsZV96c2RnaTZqOFdHOC1HSHF2dXBsNlh3_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/09-Opening.docx": "library-file:fde1_bGliZmlsZV96UWRLenNMMG92NGxyU1F0d0d6STNR_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/10-Settlement.docx": "library-file:fde1_bGliZmlsZV9saDZLd3lPd1d1R0VfQUVsd0dfaFZ3_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/11-Collection.docx": "library-file:fde1_bGliZmlsZV9uNkZVS1NPV1ljYjFzMUxYUDFMWWJR_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/12-Privacy.docx": "library-file:fde1_bGliZmlsZV9qcFdWTGZxVkxQSFQ3Z2F2Zy1UZEp3_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/13-Complaints.docx": "library-file:fde1_bGliZmlsZV9YWWluVWlTa0YtWVZuWjNyczg2dkpB_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/14-Closure.docx": "library-file:fde1_bGliZmlsZV9tVlhvcmUzaWhmX1NfNGtqb1N6aUZn_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-review/15-Analysis.docx": "https://chatgpt.com/library?file_id=libfile_fde3_f-c22aa29631f881919be759e5f0ced4ae_5f0e81468a3881919193e36ddaee76c9&account_id=personal"
-      }
+      "bytes": 5961,
+      "sha256": "569833bc99a4772cccb2aea108c710c78815992a1fae9a5e04d1656a2463aee3"
     },
     {
       "title": "أصولي | دليل استقبال أول طلبات الملاك",
       "path": "pages/owner-intake.md",
       "parent": "README.md",
-      "source": "https://chatgpt.com/space/page_e625e07704dc8191ba77bd2bcf61facf",
-      "version": 1,
-      "updated": "2026-12-28T06:14:58.120901Z",
-      "source_markdown_sha256": "1ae774fda8d602664470bf64ab212c7437ca8f98523adbe9547b79275af93769",
-      "body_start_byte": 212,
-      "body_bytes": 6998,
-      "links": {
-        "insurance/README.md": "https://chatgpt.com/space/page_f8be6cfeee388191aeab907dda63ebdb"
-      }
+      "bytes": 7113,
+      "sha256": "411bf4f9fb577df7bcdd1a2412c0939bfa6988cbc6740b245816bb4e6021084c"
     },
     {
       "title": "إدارة العقارات والملاك",
       "path": "pages/property-management.md",
       "parent": "README.md",
-      "source": "https://chatgpt.com/space/page_926782562e348191a48554b9413ced3f",
-      "version": 1,
-      "updated": "2026-12-28T06:14:31.061313Z",
-      "source_markdown_sha256": "1480e7d8aa23998c5847ffd3a5c42e66f4ac8a2afa25a46114e0bc1fd39bb167",
-      "body_start_byte": 187,
-      "body_bytes": 1894,
-      "links": {
-        "../README.md": "https://chatgpt.com/space/page_dfee2b42f8d481918c0cd2e1c521991c",
-        "insurance/README.md": "https://chatgpt.com/space/page_f8be6cfeee388191aeab907dda63ebdb"
-      }
+      "bytes": 1984,
+      "sha256": "4c2c7f21d6e112d4893ccd37a241d50d4e80ba1fe3649cae35011fdd1dd7f061"
     },
     {
       "title": "المالية والمحاسبة",
       "path": "pages/finance.md",
       "parent": "README.md",
-      "source": "https://chatgpt.com/space/page_aa6d5892f1308191a9bee7ec90470200",
-      "version": 2,
-      "updated": "2026-12-28T06:14:25.110084Z",
-      "source_markdown_sha256": "8dcad121edd79715226e36284624955a493893335aae51df4f6cdcaac34958ce",
-      "body_start_byte": 178,
-      "body_bytes": 2482,
-      "links": {
-        "../README.md": "https://chatgpt.com/space/page_dfee2b42f8d481918c0cd2e1c521991c",
-        "insurance/README.md": "https://chatgpt.com/space/page_f8be6cfeee388191aeab907dda63ebdb"
-      }
+      "bytes": 2563,
+      "sha256": "522f29586720ebf58a0b63c8029873bc97cdbaa8a38a7d9aff3f240e4c92ae47"
     },
     {
       "title": "خدمة العملاء والتحصيل",
       "path": "pages/collections.md",
       "parent": "README.md",
-      "source": "https://chatgpt.com/space/page_77ce82a671d88191a038561549496e15",
-      "version": 1,
-      "updated": "2026-12-28T06:14:18.485646Z",
-      "source_markdown_sha256": "b85739cb46c8291a67b0b4b02d79f66c1dba2c6842b9aaae17bf671ba9d962c6",
-      "body_start_byte": 185,
-      "body_bytes": 1912,
-      "links": {
-        "../README.md": "https://chatgpt.com/space/page_dfee2b42f8d481918c0cd2e1c521991c",
-        "insurance/README.md": "https://chatgpt.com/space/page_f8be6cfeee388191aeab907dda63ebdb"
-      }
+      "bytes": 2000,
+      "sha256": "1fd70dc01074c1eb263779d7606e3b02c5db4ff8de866067fc45c25698f7cacb"
     },
     {
       "title": "أصولي | تأمين تعثّر الإيجار والتحصيل بعد التعويض",
       "path": "pages/insurance/README.md",
       "parent": "README.md",
-      "source": "https://chatgpt.com/space/page_f8be6cfeee388191aeab907dda63ebdb",
-      "version": 2,
-      "updated": "2026-12-28T06:13:33.262650Z",
-      "source_markdown_sha256": "8a56215838c32b4e9679608d9e6540ed4df78146491cc9a6f70cd56a2fa70e12",
-      "body_start_byte": 344,
-      "body_bytes": 8683,
-      "links": {
-        "../../README.md": "https://chatgpt.com/space/page_dfee2b42f8d481918c0cd2e1c521991c",
-        "../marketing.md": "https://chatgpt.com/space/page_053b010afda08191941027e5c36e696a",
-        "../legal/README.md": "https://chatgpt.com/space/page_deafbaae27e0819187c2e2929e6d2372",
-        "../../files/insurance/Ossoolli-Study.pdf": "library-file:fde1_bGliZmlsZV9KSzZBRlVGWEthSnluOGJGWktySFR3_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/insurance/Ossoolli-Study.html": "library-file:fde1_bGliZmlsZV8tMERTYm1vRTdzSnNrRnBGMHQzY1Rn_FileDrive_5f0e81468a3881919193e36ddaee76c9"
-      }
+      "bytes": 8930,
+      "sha256": "6b2ac6be6625ea9ce19f9978ae134f129ced701f54dac0c8ff9c1ffdc0b9a060"
     },
     {
       "title": "مهام طحالب وتقارير الإنجاز",
       "path": "pages/tasks.md",
       "parent": "README.md",
-      "source": "https://chatgpt.com/space/page_d50051e91a848191b7f80eac08f2a830",
-      "version": 1,
-      "updated": "2026-12-26T05:43:26.225836Z",
-      "source_markdown_sha256": "18629cef3362b601d3dbf6b8d231e0792e45db3e2b3e57ac82b644415f5e980f",
-      "body_start_byte": 194,
-      "body_bytes": 1208,
-      "links": {
-        "../README.md": "https://chatgpt.com/space/page_dfee2b42f8d481918c0cd2e1c521991c",
-        "legal/review-0830.md": "https://chatgpt.com/space/page_4e3ea79c9c808191a68c67aecc38bc36"
-      }
+      "bytes": 1305,
+      "sha256": "985d779519471d22d53c1820126a2a6fd46f3b0e6f343818a9c07e01cc31c567"
     },
     {
       "title": "أصولي | دراسة السوق وخطة إطلاق 90 يومًا",
       "path": "pages/market-study.md",
       "parent": "README.md",
-      "source": "https://chatgpt.com/space/page_ffcd60368b6081918d79c8254e04fc15",
-      "version": 0,
-      "updated": "2026-12-26T03:18:41.673306Z",
-      "source_markdown_sha256": "8d328a5fe26706da5beff42c3e9bc99b6a6add0c7d1d017b2c68ef04fc119e93",
-      "body_start_byte": 213,
-      "body_bytes": 24845,
-      "links": {}
+      "bytes": 24722,
+      "sha256": "0d283d74072c4b74e8612f4f018241f3930f5409524503b2286c134fbf165dd7"
     },
     {
       "title": "مركز سياسات وخصوصية",
       "path": "pages/legal/policies.md",
       "parent": "pages/legal/README.md",
-      "source": "https://chatgpt.com/space/page_530068afa8a081918ce759fe07879185",
-      "version": 13,
-      "updated": "2026-12-28T13:01:46.866691Z",
-      "source_markdown_sha256": "6d5f4adfc59020237a6aae75ea3cd5af74995cc698a5283c84422f279f01f69c",
-      "body_start_byte": 247,
-      "body_bytes": 87100,
-      "links": {
-        "../insurance/README.md": "https://chatgpt.com/space/page_f8be6cfeee388191aeab907dda63ebdb",
-        "review-0830.md": "https://chatgpt.com/space/page_4e3ea79c9c808191a68c67aecc38bc36"
-      }
+      "bytes": 178342,
+      "sha256": "1f120243a08adadf0c95ea4bd41bd209f893577b3bfceea94f509c8480b3875f"
     },
     {
       "title": "أصولي | قرار النشر وأول عرض للمالك",
       "path": "pages/legal/publication-review.md",
       "parent": "pages/legal/README.md",
-      "source": "https://chatgpt.com/space/page_02add0e3b8b08191968618012ad88a66",
-      "version": 1,
-      "updated": "2026-12-28T06:19:35.382052Z",
-      "source_markdown_sha256": "c6ef1675d1de9260af2f685d3375ab7e38cda322c0683845008bd1786a855334",
-      "body_start_byte": 272,
-      "body_bytes": 6491,
-      "links": {
-        "../insurance/README.md": "https://chatgpt.com/space/page_f8be6cfeee388191aeab907dda63ebdb",
-        "review-0830.md": "https://chatgpt.com/space/page_4e3ea79c9c808191a68c67aecc38bc36"
-      }
+      "bytes": 6618,
+      "sha256": "3a502dc9a66d8ea02f1ca67fdc1250cfe224c25e1c68de4f0343d1245bd33141"
     },
     {
       "title": "حزمة المراجعة القانونية 0830 — 26 ديسمبر 2026",
       "path": "pages/legal/review-0830.md",
       "parent": "pages/legal/README.md",
-      "source": "https://chatgpt.com/space/page_4e3ea79c9c808191a68c67aecc38bc36",
-      "version": 3,
-      "updated": "2026-12-26T05:42:49.417138Z",
-      "source_markdown_sha256": "179b75f60d74c0338c7af09f37a42829bc9db68d1e12293fa96974dfc6dd3495",
-      "body_start_byte": 285,
-      "body_bytes": 5638,
-      "links": {
-        "README.md": "https://chatgpt.com/space/page_deafbaae27e0819187c2e2929e6d2372",
-        "../../files/legal-0830/Osoolli-0830.pdf": "library-file:fde1_bGliZmlsZV9UdHM2eHd2UV9KbDFwbFNpaUZ6bGln_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/00-Decision.docx": "library-file:fde1_bGliZmlsZV8wT2dpeHVfbDQ0d0NUaXREZFR2cFJn_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/00-Decision.pdf": "library-file:fde1_bGliZmlsZV8yUE1TSzI3MjhPM0FvWXB6bVZqX3B3_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/15-Analysis.docx": "library-file:fde1_bGliZmlsZV9jNjdBSEMzM1JkRW1PRHZrcXdCeGFR_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/15-Analysis.pdf": "library-file:fde1_bGliZmlsZV9pQUdpVkFON0ZlX0d5OUdkRktXTmpR_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/Index.docx": "library-file:fde1_bGliZmlsZV9EVmZjUjE3Sm90STBnRHpjcUpLMFFR_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/Index.pdf": "library-file:fde1_bGliZmlsZV9ta01GMWZ2NWhWSDM2VEZ0dzliV1RR_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/01-Formation.docx": "library-file:fde1_bGliZmlsZV9vY21GbTdNemVJa0hYWE02MkJ1VGVR_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/01-Formation.pdf": "library-file:fde1_bGliZmlsZV9CMVktdFNPVk5PZTRfRzcwZFFMcDVR_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/02-Management.docx": "library-file:fde1_bGliZmlsZV9NSGpOaVFLN1VvNm51cm5scE93Z2h3_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/02-Management.pdf": "library-file:fde1_bGliZmlsZV94UVFwX1lUNkFkUGlIbTM3UUlXc1Z3_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/03-Costs.docx": "library-file:fde1_bGliZmlsZV9IN0dqb1VzWXh3cDBlNmNKLWZiY3Bn_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/03-Costs.pdf": "library-file:fde1_bGliZmlsZV8ySy1aWjJzSnVrMjZfaU1SdFNYVm9R_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/04-Counsel.docx": "library-file:fde1_bGliZmlsZV9uVkxGTWNxazR5b0ExZkd3bWdSWTFB_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/04-Counsel.pdf": "library-file:fde1_bGliZmlsZV82dFpicWpUZE1IUV81LThHUXpIMV9n_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/05-Residential.docx": "library-file:fde1_bGliZmlsZV9hTzJSNW1ndFI0Rl9Lam9QamlVR3FB_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/05-Residential.pdf": "library-file:fde1_bGliZmlsZV84bm9LNkdfeHZDTmNzMFNSeC1jNE5n_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/06-Commercial.docx": "library-file:fde1_bGliZmlsZV9WMURrdUJRLTFJb2RrUjBmRnNVVFRn_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/06-Commercial.pdf": "library-file:fde1_bGliZmlsZV9lSVpYdGc1U2hIMjU4TjFHQlE2aVdB_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/07-Authority.docx": "library-file:fde1_bGliZmlsZV9qWmgzblhYYWhEa0xQb2x5WnB3c3hn_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/07-Authority.pdf": "library-file:fde1_bGliZmlsZV80SVpKYm9JcmppYVJXX2xTWUI5ZlV3_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/08-Handover.docx": "library-file:fde1_bGliZmlsZV9NSEoyU191QXQ2bE5LSmdTVFMtZjBB_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/08-Handover.pdf": "library-file:fde1_bGliZmlsZV9kSGJpOHYxUVB2VG1SZE1Nd2tTNkZn_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/09-Opening.docx": "library-file:fde1_bGliZmlsZV9jNkpGbGllSW45WnkxV2hOUGdmU0h3_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/09-Opening.pdf": "library-file:fde1_bGliZmlsZV9WRzdSN2JOSmNyMkJIYXhDUllTT0dR_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/10-Settlement.docx": "library-file:fde1_bGliZmlsZV9jbk9GX2hETW5ZMnJ3bEtpRm95RWhn_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/10-Settlement.pdf": "library-file:fde1_bGliZmlsZV9QTG5kWFgwNmFPQjRodW11X0YyMHNn_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/11-Collection.docx": "library-file:fde1_bGliZmlsZV9fZ2xkRFJ0UDBrUFdZWUUxRllyNndR_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/11-Collection.pdf": "library-file:fde1_bGliZmlsZV83Y2ZESjB2a1FkTDhBdU5hc1dFeTdB_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/12-Privacy.docx": "library-file:fde1_bGliZmlsZV9TOWpBX2JQN2xRRmE2Qy05ZmdUcUFn_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/12-Privacy.pdf": "library-file:fde1_bGliZmlsZV9nbHRuelZYZzRIWXFfQ3d3YnNDRi1n_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/13-Complaints.docx": "library-file:fde1_bGliZmlsZV9hRnNkbFJmdUw2TGk3OEJDMmszYmxR_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/13-Complaints.pdf": "library-file:fde1_bGliZmlsZV9JM1RfOEg5X3NXSDB6RDdaTDlmdDRR_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/14-Closure.docx": "library-file:fde1_bGliZmlsZV9xRHF3ZEtucDJvOXdWUzdwQWZuTjBR_FileDrive_5f0e81468a3881919193e36ddaee76c9",
-        "../../files/legal-0830/14-Closure.pdf": "library-file:fde1_bGliZmlsZV91TUF3bHA2WGJKU0lGZzlCdDl1Y0JR_FileDrive_5f0e81468a3881919193e36ddaee76c9"
-      }
+      "bytes": 5826,
+      "sha256": "05c763097ba93124f8f90bb814d57ba7171512c1a0041a812b8ebbe9fdf6a283"
     },
     {
       "title": "أصولي | مسودة تحديث ضمان التعثّر للموقع",
       "path": "pages/insurance/website-draft.md",
       "parent": "pages/insurance/README.md",
-      "source": "https://chatgpt.com/space/page_8a32be2dafc48191a6f2654da392f953",
-      "version": 1,
-      "updated": "2026-12-28T06:15:31.681903Z",
-      "source_markdown_sha256": "4e9569fd8bf63e3435262a351add55059701eddd4c03d8d1951298c59fddec3b",
-      "body_start_byte": 311,
-      "body_bytes": 3612,
-      "links": {
-        "README.md": "https://chatgpt.com/space/page_f8be6cfeee388191aeab907dda63ebdb"
-      }
+      "bytes": 3737,
+      "sha256": "816763a8ff7e377d9692a120d46b17350da671cae68a4fde5665545f994cac5d"
     }
   ],
   "attachments": [
@@ -533,6 +338,108 @@
       "sha256": "df5d908a87194fa9641e0a562b111157d226e007f5351a790fb9086b4124a74a"
     },
     {
+      "path": "files/legal-project/01-Formation.docx",
+      "page": "files/legal-project/README.md",
+      "bytes": 37992,
+      "sha256": "cf6faa82b6c0b940130f8819f93b8b988550e9edf343f1cc13c8010284dbdcae"
+    },
+    {
+      "path": "files/legal-project/02-Management.docx",
+      "page": "files/legal-project/README.md",
+      "bytes": 38043,
+      "sha256": "c1a2f58b9ffa21999f562bc0fb9c6b2bf9d7a2121cd6fae983a9d7809d7e899d"
+    },
+    {
+      "path": "files/legal-project/03-Costs.docx",
+      "page": "files/legal-project/README.md",
+      "bytes": 37824,
+      "sha256": "4bdb86a69c2795f6847dbdd36fe53769843ba4c8c424f10fabb5c75ab71d7eb5"
+    },
+    {
+      "path": "files/legal-project/04-Counsel.docx",
+      "page": "files/legal-project/README.md",
+      "bytes": 37826,
+      "sha256": "0a35c337c3dca3a06e6aacdc7237d2dd96d70cd4ebea1b3b46f3199fa64eedb0"
+    },
+    {
+      "path": "files/legal-project/05-Residential.docx",
+      "page": "files/legal-project/README.md",
+      "bytes": 38030,
+      "sha256": "45a8f03425614ed60f67c148bf043d5cf24b3f403886a91e8fc38ae1364ce152"
+    },
+    {
+      "path": "files/legal-project/06-Commercial.docx",
+      "page": "files/legal-project/README.md",
+      "bytes": 38231,
+      "sha256": "bfe1646c4316f612e9f89ce15c902f1bbf3799ae2eed583777adb7d8d31a72cd"
+    },
+    {
+      "path": "files/legal-project/07-Authority.docx",
+      "page": "files/legal-project/README.md",
+      "bytes": 37646,
+      "sha256": "bf80114b75b55ce95e4ec70ec071769edc0c5b299b2d674559949cd35bc1a8ed"
+    },
+    {
+      "path": "files/legal-project/08-Handover.docx",
+      "page": "files/legal-project/README.md",
+      "bytes": 37522,
+      "sha256": "f43839e0584126bcfe56bba8ef90e26b8c5379d293aa4852ca8c2b3e22c4f176"
+    },
+    {
+      "path": "files/legal-project/09-Opening.docx",
+      "page": "files/legal-project/README.md",
+      "bytes": 37548,
+      "sha256": "c4268906a2a482ad63cb708d378780fdb940bd791e37424f890ed14a1fef7bd1"
+    },
+    {
+      "path": "files/legal-project/10-Settlement.docx",
+      "page": "files/legal-project/README.md",
+      "bytes": 37751,
+      "sha256": "a00285a0dcb74895e566ebbd782dbee56f1703e4ae910d7dc6e0a1a00b0fb620"
+    },
+    {
+      "path": "files/legal-project/11-Collection.docx",
+      "page": "files/legal-project/README.md",
+      "bytes": 37686,
+      "sha256": "a40f118850c45a83a532646c7966731006350e1e070f3e5f749a23ce0a957e8e"
+    },
+    {
+      "path": "files/legal-project/12-Privacy.docx",
+      "page": "files/legal-project/README.md",
+      "bytes": 37874,
+      "sha256": "58413f348fd037c72139bc20c67e30897e947fe33b1f40eda244ab96eb26ae66"
+    },
+    {
+      "path": "files/legal-project/13-Complaints.docx",
+      "page": "files/legal-project/README.md",
+      "bytes": 37581,
+      "sha256": "067ddaa5faf51797c56c57d044143176e10d511062e8651877aef9cc64144ef1"
+    },
+    {
+      "path": "files/legal-project/14-Closure.docx",
+      "page": "files/legal-project/README.md",
+      "bytes": 37676,
+      "sha256": "a33f0ea4d76ed18f033b848fa4f5a7bd8d7a763f4ffeed70358781f44135564a"
+    },
+    {
+      "path": "files/legal-project/15-Review.docx",
+      "page": "files/legal-project/README.md",
+      "bytes": 42239,
+      "sha256": "5a22668df5eb71aa3d00cc491450f6cc6a4a690130f085fcaa9505133fc60dc3"
+    },
+    {
+      "path": "files/legal-project/Osoolli-Legal.pdf",
+      "page": "files/legal-project/README.md",
+      "bytes": 349092,
+      "sha256": "060785c201b67c5c81eb41e1e3b7a67d24c33df1e2f07ceba0e28bb2852b97f3"
+    },
+    {
+      "path": "files/legal-project/Osoolli-Word.zip",
+      "page": "files/legal-project/README.md",
+      "bytes": 574159,
+      "sha256": "9e7f0b196cd1f6f497daa0888097d356ceebeaabf8b2f6530f8cf96208f4bc7b"
+    },
+    {
       "path": "files/legal-review/00-Decision.docx",
       "page": "pages/legal/README.md",
       "bytes": 38630,
@@ -645,6 +552,26 @@
       "page": "pages/legal/README.md",
       "bytes": 642936,
       "sha256": "a0e04f9ae51d4660bcc5cba350038c3afe802f31be25b05c253a06c03905e424"
+    }
+  ],
+  "packages": [
+    {
+      "directory": "files/legal-project",
+      "reference": "files/legal-project/Osoolli-Legal.pdf",
+      "pages": 31,
+      "index": "files/legal-project/README.md"
+    },
+    {
+      "directory": "files/legal-0830",
+      "reference": "files/legal-0830/Osoolli-0830.pdf",
+      "pages": 48,
+      "index": "pages/legal/review-0830.md"
+    },
+    {
+      "directory": "files/legal-review",
+      "reference": "files/legal-review/Osoolli-Review.pdf",
+      "pages": 65,
+      "index": "pages/legal/README.md"
     }
   ]
 }
