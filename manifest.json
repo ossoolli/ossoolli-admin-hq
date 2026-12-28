@@ -5,71 +5,71 @@
       "title": "أصولي | المقر الإداري",
       "path": "README.md",
       "parent": null,
-      "bytes": 5331,
-      "sha256": "127a0c335a3302060910232ffde7056ea9876cc5514770cbcffc13e0322b7899"
+      "bytes": 6944,
+      "sha256": "29a1041911b285e02c490feb78133b2ca385fdc3555c0a1c9616dcc925331d39"
     },
     {
       "title": "تطوير الموقع الإلكتروني",
       "path": "pages/website.md",
       "parent": "README.md",
-      "bytes": 3118,
-      "sha256": "0acd7a1eaffe4cf1715e616e671fb08b16243db833ac65ba8ee1082b2f8fe925"
+      "bytes": 4496,
+      "sha256": "4b0b299bc7d7776d487484ac37f69999f481be495dccd8d4dfe7bab4d42899d3"
     },
     {
       "title": "الاستراتيجية ومؤشرات الأداء",
       "path": "pages/strategy.md",
       "parent": "README.md",
-      "bytes": 1740,
-      "sha256": "70e52ad50cc8c6104bf92fb1cdb725fdf69a0f7b83133d9a4c1f2f98f9a56052"
+      "bytes": 2838,
+      "sha256": "9b8fb63de313bbac7d2d792111965723b06317f4fd16470a0d31269ab64c15f8"
     },
     {
       "title": "التسويق والمبيعات",
       "path": "pages/marketing.md",
       "parent": "README.md",
-      "bytes": 2436,
-      "sha256": "d1a585b5a5b8a65ee71c2d705ac6536e6f080216271f7c3c8845f2066137709a"
+      "bytes": 2798,
+      "sha256": "0dbdda166e1d99b47c40709e04ef36a8a7ffb8b2c9f2799baa6135758049a819"
     },
     {
       "title": "الشؤون القانونية والعقود",
       "path": "pages/legal/README.md",
       "parent": "README.md",
-      "bytes": 5961,
-      "sha256": "569833bc99a4772cccb2aea108c710c78815992a1fae9a5e04d1656a2463aee3"
+      "bytes": 7345,
+      "sha256": "dcc60cd192883ab2c7212fb7dadb2db8e4e370d5746de9af8de10359510d9c71"
     },
     {
       "title": "أصولي | دليل استقبال أول طلبات الملاك",
       "path": "pages/owner-intake.md",
       "parent": "README.md",
-      "bytes": 7113,
-      "sha256": "411bf4f9fb577df7bcdd1a2412c0939bfa6988cbc6740b245816bb4e6021084c"
+      "bytes": 7906,
+      "sha256": "8083d7a93577aa8716db64cfece3ecea555a3fe20acf328a974eb80234117bb2"
     },
     {
       "title": "إدارة العقارات والملاك",
       "path": "pages/property-management.md",
       "parent": "README.md",
-      "bytes": 1984,
-      "sha256": "4c2c7f21d6e112d4893ccd37a241d50d4e80ba1fe3649cae35011fdd1dd7f061"
+      "bytes": 2430,
+      "sha256": "578173cc3a826a89e143fec292a02d23600cadfe06eb9df007f2996a9c81b1b1"
     },
     {
       "title": "المالية والمحاسبة",
       "path": "pages/finance.md",
       "parent": "README.md",
-      "bytes": 2563,
-      "sha256": "522f29586720ebf58a0b63c8029873bc97cdbaa8a38a7d9aff3f240e4c92ae47"
+      "bytes": 4368,
+      "sha256": "c5feb97f221a17926d9fdac632e57e92225f131d48b6e108c25f8351255b764c"
     },
     {
       "title": "خدمة العملاء والتحصيل",
       "path": "pages/collections.md",
       "parent": "README.md",
-      "bytes": 2000,
-      "sha256": "1fd70dc01074c1eb263779d7606e3b02c5db4ff8de866067fc45c25698f7cacb"
+      "bytes": 2518,
+      "sha256": "6badac02a2562474b7ab7146822115b687d07511f58f584d796b6a6812f00fd9"
     },
     {
       "title": "أصولي | تأمين تعثّر الإيجار والتحصيل بعد التعويض",
       "path": "pages/insurance/README.md",
       "parent": "README.md",
-      "bytes": 8930,
-      "sha256": "6b2ac6be6625ea9ce19f9978ae134f129ced701f54dac0c8ff9c1ffdc0b9a060"
+      "bytes": 11440,
+      "sha256": "d51a583b076350ca59e07dfaf5720bedba6cf702e35b4627d384b9040c4b884e"
     },
     {
       "title": "مهام طحالب وتقارير الإنجاز",
@@ -82,36 +82,36 @@
       "title": "أصولي | دراسة السوق وخطة إطلاق 90 يومًا",
       "path": "pages/market-study.md",
       "parent": "README.md",
-      "bytes": 24722,
-      "sha256": "0d283d74072c4b74e8612f4f018241f3930f5409524503b2286c134fbf165dd7"
+      "bytes": 25222,
+      "sha256": "cdc939468c50b12c39c72321baa78e76562fdc0bde6cef80a9fdca4fd2486ee6"
     },
     {
       "title": "مركز سياسات وخصوصية",
       "path": "pages/legal/policies.md",
       "parent": "pages/legal/README.md",
-      "bytes": 178342,
-      "sha256": "1f120243a08adadf0c95ea4bd41bd209f893577b3bfceea94f509c8480b3875f"
+      "bytes": 180517,
+      "sha256": "4ffc500fe25c9b633963a772b85c2cb427905dfe35ac6be753c40ee829986d73"
     },
     {
       "title": "أصولي | قرار النشر وأول عرض للمالك",
       "path": "pages/legal/publication-review.md",
       "parent": "pages/legal/README.md",
-      "bytes": 6618,
-      "sha256": "3a502dc9a66d8ea02f1ca67fdc1250cfe224c25e1c68de4f0343d1245bd33141"
+      "bytes": 8617,
+      "sha256": "b71b8ff09ce0a7e304f977af8173115a55f097f25ac904d74093f8d9b995a917"
     },
     {
       "title": "حزمة المراجعة القانونية 0830 — 26 ديسمبر 2026",
       "path": "pages/legal/review-0830.md",
       "parent": "pages/legal/README.md",
-      "bytes": 5826,
-      "sha256": "05c763097ba93124f8f90bb814d57ba7171512c1a0041a812b8ebbe9fdf6a283"
+      "bytes": 7344,
+      "sha256": "f66e95bf1f1604a21b6ed509762e41374fd68e7b85fbfeb83f8ca1db171aa620"
     },
     {
       "title": "أصولي | مسودة تحديث ضمان التعثّر للموقع",
       "path": "pages/insurance/website-draft.md",
       "parent": "pages/insurance/README.md",
-      "bytes": 3737,
-      "sha256": "816763a8ff7e377d9692a120d46b17350da671cae68a4fde5665545f994cac5d"
+      "bytes": 4199,
+      "sha256": "5bd1c80ddda46e9ed5a3765f1e45d8367f3557f9055657c7f1e15404178f7471"
     }
   ],
   "attachments": [
