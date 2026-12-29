@@ -48,7 +48,6 @@
 - [الشؤون القانونية والعقود](pages/legal/README.md)
 
 - [التسويق والمبيعات](pages/marketing.md)
-
 ---
 
 [سجل الصفحات والمرفقات](manifest.json) · [بصمات التحقق](SHA256SUMS)
