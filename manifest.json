@@ -5,8 +5,8 @@
       "title": "أصولي | المقر الإداري",
       "path": "README.md",
       "parent": null,
-      "bytes": 6943,
-      "sha256": "546ff3e0b430201b97f4a8f96792cf6807d4ed710d79babc454236c96ae4d843"
+      "bytes": 7530,
+      "sha256": "e77c664c2355e7811c7b4024514921558702ae1f01f700efeb58bf89431e3013"
     },
     {
       "title": "تطوير الموقع الإلكتروني",
@@ -33,8 +33,8 @@
       "title": "الشؤون القانونية والعقود",
       "path": "pages/legal/README.md",
       "parent": "README.md",
-      "bytes": 7260,
-      "sha256": "ced1d3a13d68cfc857edf866cefc760b9adfc994a74335f96c376d7e2e132d0a"
+      "bytes": 7941,
+      "sha256": "444f4c2fcf8a1af640dc8452d0b49c53f6aab2b2c73c4887978f9c3138e624e9"
     },
     {
       "title": "أصولي | دليل استقبال أول طلبات الملاك",
@@ -89,8 +89,8 @@
       "title": "مركز سياسات وخصوصية",
       "path": "pages/legal/policies.md",
       "parent": "pages/legal/README.md",
-      "bytes": 180517,
-      "sha256": "4ffc500fe25c9b633963a772b85c2cb427905dfe35ac6be753c40ee829986d73"
+      "bytes": 644345,
+      "sha256": "6f1a6a333736b8a4a94b78389dbb8f0fcd9a3f49c9fde37da072c5f4b09bbed7"
     },
     {
       "title": "أصولي | قرار النشر وأول عرض للمالك",
@@ -112,6 +112,48 @@
       "parent": "pages/insurance/README.md",
       "bytes": 4199,
       "sha256": "5bd1c80ddda46e9ed5a3765f1e45d8367f3557f9055657c7f1e15404178f7471"
+    },
+    {
+      "title": "مركز سياسات وخصوصية | الإحالة والقبول والأهلية (01–08)",
+      "path": "pages/legal/policies-01.md",
+      "parent": "pages/legal/policies.md",
+      "bytes": 63247,
+      "sha256": "f3ec07544db752742902c49403340a13cfddc21dfb0c1fc9042ea1c316df6347"
+    },
+    {
+      "title": "مركز سياسات وخصوصية | التعاقد والتسليم والإدارة (09–16)",
+      "path": "pages/legal/policies-02.md",
+      "parent": "pages/legal/policies.md",
+      "bytes": 65960,
+      "sha256": "5cdcfafc2ad5eae6f42858113dfaa184c9e943f5f3ad5b00dd11d1afdc823a2e"
+    },
+    {
+      "title": "مركز سياسات وخصوصية | المدفوعات والعمولة والتأخر (17–24)",
+      "path": "pages/legal/policies-03.md",
+      "parent": "pages/legal/policies.md",
+      "bytes": 90590,
+      "sha256": "1606aed9af0d27efe74c206dda0ab96a6cf4b4ab73c1eeccb20f38d32e06a910"
+    },
+    {
+      "title": "مركز سياسات وخصوصية | القضاء والتأمين والمصاريف (25–32)",
+      "path": "pages/legal/policies-04.md",
+      "parent": "pages/legal/policies.md",
+      "bytes": 107175,
+      "sha256": "274b83642f919aff0c097d5286599a7a57fb2b2d255556bb7a258e70d1f28a17"
+    },
+    {
+      "title": "مركز سياسات وخصوصية | الاسترداد والإغلاق والشكاوى (33–40)",
+      "path": "pages/legal/policies-05.md",
+      "parent": "pages/legal/policies.md",
+      "bytes": 107285,
+      "sha256": "dff1e4d3220b1023e7020f4841fcd36f7565d2d811794b436740916b5b5ebef9"
+    },
+    {
+      "title": "مركز سياسات وخصوصية | الخصوصية والتقنية والحوكمة (41–48)",
+      "path": "pages/legal/policies-06.md",
+      "parent": "pages/legal/policies.md",
+      "bytes": 211607,
+      "sha256": "4d4c71a604e054bc6b95bc174cc36318f2830dd41fbfe52acfa2350fe46613ff"
     }
   ],
   "attachments": [
